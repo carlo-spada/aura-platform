@@ -1,0 +1,29 @@
+{
+  "name": "aura-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-powered career companion platform - unified monorepo",
+  "author": "Carlo Spada",
+  "license": "MIT",
+  "packageManager": "pnpm@8.15.0",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "dev:frontend": "pnpm --filter frontend dev",
+    "dev:api": "pnpm --filter core-api dev",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "clean": "turbo run clean && rm -rf node_modules",
+    "setup": "pnpm install && ./scripts/setup-local.sh"
+  },
+  "devDependencies": {
+    "turbo": "^1.13.4",
+    "@changesets/cli": "^2.27.1",
+    "prettier": "^3.3.3",
+    "typescript": "^5.5.4"
+  }
+}
