@@ -1,4 +1,4 @@
-import type { User, SubscriptionTier } from '@aura/types';
+import type { User, SubscriptionTier } from '@aura/types/dist/index.js';
 
 // Subscription tier definitions
 export const SUBSCRIPTION_TIERS: Record<string, SubscriptionTier> = {

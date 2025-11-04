@@ -118,7 +118,7 @@ export interface UserPreferences {
 export interface OnboardingData {
   step: number;
   completed: boolean;
-  cv?: File;
+  cv?: string; // URL or base64 string instead of File
   preferences?: UserPreferences;
   skills?: string[];
   profile?: Partial<UserProfile>;
