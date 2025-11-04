@@ -1,0 +1,30 @@
+{
+  "name": "aura-frontend",
+  "type": "vite-react",
+  "root": "frontend",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/carlo-spada/aura-platform",
+    "directory": "frontend"
+  },
+  "build": {
+    "command": "pnpm build",
+    "outputDirectory": "dist"
+  },
+  "dev": {
+    "command": "pnpm dev",
+    "port": 5173
+  },
+  "env": {
+    "development": {
+      "VITE_API_URL": "http://localhost:3001",
+      "VITE_SUPABASE_URL": "$VITE_SUPABASE_URL",
+      "VITE_SUPABASE_ANON_KEY": "$VITE_SUPABASE_ANON_KEY"
+    },
+    "production": {
+      "VITE_API_URL": "https://api.aura.carlospada.me",
+      "VITE_SUPABASE_URL": "$VITE_SUPABASE_URL",
+      "VITE_SUPABASE_ANON_KEY": "$VITE_SUPABASE_ANON_KEY"
+    }
+  }
+}
